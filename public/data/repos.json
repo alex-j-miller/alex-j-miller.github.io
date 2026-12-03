@@ -1,5 +1,21 @@
 [
   {
+    "name": "ENGR220",
+    "description": null,
+    "html_url": "https://github.com/alex-j-miller/ENGR220",
+    "stargazers_count": 0,
+    "language": "C",
+    "updated_at": "2026-12-02T20:35:39Z"
+  },
+  {
+    "name": "DATA100",
+    "description": null,
+    "html_url": "https://github.com/alex-j-miller/DATA100",
+    "stargazers_count": 0,
+    "language": null,
+    "updated_at": "2026-12-02T20:12:43Z"
+  },
+  {
     "name": "classpilot",
     "description": null,
     "html_url": "https://github.com/alex-j-miller/classpilot",
